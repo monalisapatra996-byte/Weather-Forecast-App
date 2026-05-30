@@ -1,0 +1,59 @@
+PROJECT REPORT
+
+Project Name:
+Weather Forecast App
+
+Developed By:
+Monalisa Patra
+
+Technologies Used:
+HTML
+CSS
+JavaScript
+
+Project Description:
+Weather Forecast App is a web application developed using HTML, CSS, and JavaScript.
+
+The application allows users to enter a city name and view weather information such as temperature, humidity, wind speed, and weather condition.
+
+This project uses JavaScript objects to simulate weather data.
+
+Project Features:
+
+1. City Search Functionality
+2. Temperature Display
+3. Humidity Display
+4. Wind Speed Display
+5. Weather Condition Display
+6. Responsive User Interface
+7. Dynamic Data Update
+
+Files Used:
+
+1. index.html
+2. style.css
+3. script.js
+4. README.md
+
+Tools Used:
+
+1. Visual Studio Code
+2. Web Browser
+3. GitHub
+
+Folder Structure:
+
+Weather-Forecast-App/
+│
+├── index.html
+├── style.css
+├── script.js
+├── README.md
+│
+├── images/
+├── screenshots/
+└── documentation/
+
+Conclusion:
+
+This project improved understanding of HTML, CSS, and JavaScript concepts such as DOM manipulation, functions, objects, and dynamic content display.

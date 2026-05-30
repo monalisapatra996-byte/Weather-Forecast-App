@@ -1,0 +1,140 @@
+/* Reset Styling */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+/* Body */
+
+body{
+
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+
+background:linear-gradient(
+135deg,
+#4facfe,
+#00f2fe);
+
+}
+
+/* Main Container */
+
+.container{
+
+width:100%;
+display:flex;
+justify-content:center;
+
+}
+
+/* Weather App Card */
+
+.weather-app{
+
+background:white;
+
+padding:30px;
+
+border-radius:20px;
+
+width:400px;
+
+text-align:center;
+
+box-shadow:0 8px 20px rgba(0,0,0,0.2);
+
+}
+
+/* Heading */
+
+h1{
+
+margin-bottom:20px;
+
+}
+
+/* Search Box */
+
+.search-box{
+
+display:flex;
+
+gap:10px;
+
+margin-bottom:25px;
+
+}
+
+.search-box input{
+
+flex:1;
+
+padding:12px;
+
+border-radius:8px;
+
+border:1px solid #ccc;
+
+font-size:16px;
+
+}
+
+.search-box button{
+
+padding:12px 20px;
+
+background:#007BFF;
+
+color:white;
+
+border:none;
+
+border-radius:8px;
+
+cursor:pointer;
+
+}
+
+.search-box button:hover{
+
+background:#0056b3;
+
+}
+
+/* Weather Card */
+
+.weather-icon{
+
+width:100px;
+
+margin:15px 0;
+
+}
+
+.details{
+
+display:flex;
+
+justify-content:space-between;
+
+margin-top:25px;
+
+}
+
+.box{
+
+background:#f4f4f4;
+
+padding:15px;
+
+border-radius:10px;
+
+width:45%;
+
+}
